@@ -1,0 +1,12 @@
+# DSH bundle patch: mount the bundled multi-role-judge skill directory into the
+# skill registry with a dedicated skill-filesystem provider. `baseUrl` is the
+# profile include root supplied by the Loader; this is the same resolution
+# pattern DSH's own presets use to locate a package's skills directory.
+- insert:
+    - id: multi-role-judge-skill-filesystem
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: multi-role-judge
+        includeDefaultRoots: false
+        customSkillDirs:
+          - !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('dsh-plugin-multi-role-judge/package.json')), 'skills')

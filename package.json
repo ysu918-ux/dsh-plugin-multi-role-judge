@@ -1,0 +1,35 @@
+{
+  "name": "dsh-plugin-multi-role-judge",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Multi-role judge skill for DeepSeek Harness: executor and independent verifier separation, chained auto-wakeup, append-only hash-chain ledger with CAS and role locks. Zero dependency, Python standard library only.",
+  "keywords": ["dsh-plugin", "dsh-skill", "multi-agent", "verification", "ledger", "subagent", "agent-team"],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "index.json",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "skills",
+    "icon.svg",
+    "icons",
+    "README.md",
+    "LICENSE",
+    "self_test.py"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0"
+  }
+}

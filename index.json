@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "title": { "en": "Multi-role judge skill index", "zh": "多角色判断技能索引" },
+  "description": { "en": "Community index for the dsh-plugin-multi-role-judge bundle.", "zh": "dsh-plugin-multi-role-judge 组合包的社区索引。" },
+  "plugins": [
+    {
+      "name": "dsh-plugin-multi-role-judge",
+      "title": "Multi-role Judge",
+      "description": "Executor/verifier separation with chained auto-wakeup and an append-only SHA-256 hash-chain ledger with CAS and role locks. Zero dependency.",
+      "icon": "icons/dsh-plugin-multi-role-judge.svg",
+      "author": "Community contributor",
+      "repository": { "url": "https://github.com/ysu918-ux/dsh-plugin-multi-role-judge" },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796486400,
+          "source": { "type": "npm" },
+          "engines": { "dsh": ">=0.2.0" }
+        }
+      ]
+    }
+  ]
+}

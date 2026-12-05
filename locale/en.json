@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Multi-role Judge skill",
+    "description": "Adds the multi-role-judge skill to DeepSeek Harness: executor and independent verifier separation, chained auto-wakeup, and an append-only SHA-256 hash-chain ledger with CAS compare-and-set and role locks. Pure Python standard library: zero dependencies, no install configuration. Triggered by phrases like 'multi-role judge'; the user confirms the acceptance criteria once before launch, then the pipeline runs to the verifier's final report. It provides the workflow and ledger mechanism only: it does not replace model judgment and cannot verify the truth of submitted evidence."
+  }
+}
